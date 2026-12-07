@@ -15,12 +15,12 @@
     "@automerge/automerge": "3.5.0"
   },
   "devDependencies": {
-    "@sveltejs/vite-plugin-svelte": "7.3.2",
+    "@sveltejs/vite-plugin-svelte": "7.3.3",
     "jsdom": "31.0.1",
-    "svelte": "5.59.2",
-    "vite": "8.4.0",
+    "svelte": "5.60.1",
+    "vite": "8.4.1",
     "vite-plugin-wasm": "3.6.0",
     "vitest": "5.1.2",
-    "wrangler": "4.168.0"
+    "wrangler": "4.171.0"
   }
 }
