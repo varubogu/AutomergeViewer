@@ -16,11 +16,11 @@
   },
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "7.3.3",
-    "jsdom": "31.1.0",
-    "svelte": "5.60.2",
-    "vite": "8.4.2",
+    "jsdom": "31.3.0",
+    "svelte": "5.61.1",
+    "vite": "8.4.4",
     "vite-plugin-wasm": "3.6.0",
     "vitest": "5.1.2",
-    "wrangler": "4.173.1"
+    "wrangler": "4.176.0"
   }
 }
